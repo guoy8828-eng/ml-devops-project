@@ -1,4 +1,5 @@
-﻿__pycache__/
+echo "# Python
+__pycache__/
 *.py[cod]
 *$py.class
 *.so
@@ -7,16 +8,10 @@ env/
 venv/
 .venv/
 .env
-.idea/
-.vscode/
-*.swp
-*.swo
 
-# DVC - 忽略数据文件但允许 DVC 元文件
+# DVC
 data/raw/
 data/processed/
-!data/raw/*.dvc
-!data/processed/*.dvc
 !.gitkeep
 
 # MLflow
@@ -28,6 +23,12 @@ ml/models/
 .pytest_cache/
 htmlcov/
 
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
 # OS
 .DS_Store
-Thumbs.db
+Thumbs.db" | Out-File -FilePath ".gitignore" -Encoding utf8
