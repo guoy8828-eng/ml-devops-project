@@ -1,0 +1,14 @@
+﻿model:
+  name: "random_forest"
+  parameters:
+    max_depth: 15
+    random_state: 42
+
+training:
+  test_size: 0.2
+  random_state: 42
+
+data:
+  version: "v2"
+  features: ["feature1", "feature2", "feature3"]
+  target: "target"

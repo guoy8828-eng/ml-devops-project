@@ -1,0 +1,33 @@
+﻿__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.env
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# DVC - 忽略数据文件但允许 DVC 元文件
+data/raw/
+data/processed/
+!data/raw/*.dvc
+!data/processed/*.dvc
+!.gitkeep
+
+# MLflow
+ml/mlruns/
+ml/models/
+
+# Coverage
+.coverage
+.pytest_cache/
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db
